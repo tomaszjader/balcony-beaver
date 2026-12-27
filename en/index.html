@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyBeaver — Beavers on the Balcony</title>
+  <meta name="description" content="Chip and Splash are building a dam between the flowerpots. Scroll through the film, listen to the beavers and work out how many trips they’ll need.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-beaver/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-beaver/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-beaver/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-beaver/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-beaver/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-beaver/en/">
+  <meta property="og:title" content="BalconyBeaver — Beavers on the Balcony">
+  <meta property="og:description" content="Two beavers, one twig and a rubber duck waiting for water.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-beaver/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../beaver.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#bobry">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../beaver.svg" width="48" height="42" alt="">Balcony<span>Beaver</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#bobry">Meet the pair</a>
+      <a href="#kalkulator">Dam planner</a>
+      <a href="#pytania">FAQ</a>
+      <a class="mobile-contact" href="#kontakt">Contact</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="Chip and Splash on the balcony">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="Two brown beavers hold a willow twig on a sunny balcony." fetchpriority="high" width="1920" height="1084">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Morning on the tenth floor</div>
+        <h1>Beavers on <br><em>the balcony.</em></h1>
+        <p>Chip and Splash are building a dam.<br>All they need now is a river.</p>
+        <div class="actions">
+          <a class="pill" href="#bobry">Meet the pair <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#bobry" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="bobry" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="Chestnut Chip and dark brown Splash sit face to face, each holding one end of a twig." width="800" height="1060" loading="lazy">
+      <figcaption>Chip &amp; Splash</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>Who ordered<br><em>a river?</em></h2>
+      <p>At seven, Chip laid the first stick between the flowerpots. Splash brought the second. They met halfway with the third, each carrying a different end.</p>
+      <p>By noon the dam was ready. A rubber duck perched on top. “When’s the water coming?” Splash glanced at the neighbour’s watering can. “Usually around six.”</p>
+      <a class="link" href="#kalkulator">Count the trips <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="dam">
+    <div class="wrap">
+      <div class="kicker">Trip calculator and timer</div>
+      <h2>How many trips <em>for one dam?</em></h2>
+      <p>Choose how many sticks the dam needs, how long a round trip takes and how many sticks the pair carry together. The final trip takes just as long, even with a lighter load.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="sticks">Sticks for the dam <output for="sticks">50</output></label>
+          <input type="range" id="sticks" min="1" max="200" value="50">
+          <label for="minutes">Time per trip <output for="minutes">3 min</output></label>
+          <input type="range" id="minutes" min="1" max="30" value="3">
+          <label for="load">Sticks per trip <output for="load">4</output></label>
+          <input type="range" id="load" min="1" max="12" value="4">
+          <small>Changing the trip time resets the timer.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Total travel time</h3>
+          <strong id="total">39 min</strong>
+          <div class="split">Trips <b id="trips">13</b></div>
+          <div class="split">Sticks on the last trip <b id="last">2</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Time left</span><b role="timer" id="clock">03:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Trip progress"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Start trip</button>
+          <button type="button" id="restart">Reset timer</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>What about <em>the duck?</em></h2>
+      <details open><summary>Did the duck ever get to swim?</summary>
+        <p>Yes, in an empty strawberry bowl. Chip built a little jetty and Splash opened a boat rental with one leaf in the fleet.</p></details>
+      <details><summary>Do these beavers really live on a balcony?</summary>
+        <p>Chip and Splash are fictional neighbours. The images, film and sound were created with Higgsfield. No beaver had to take the lift to the tenth floor.</p></details>
+      <details><summary>How do I hear the beavers?</summary>
+        <p>Choose “Listen” at the top to play the film with sound. Scrolling moves the film forwards or backwards in silence. With reduced motion on, the film only plays when you start it.</p></details>
+      <details><summary>How does the timer work?</summary>
+        <p>Choose a trip time and select “Start trip”. You can pause and resume the countdown. Keep the page open to see a message when the trip ends.</p></details>
+    </div>
+    <figure><img src="../assets/tama.jpg" alt="A yellow rubber duck sits on a tiny dam of sticks between two blue flowerpots." width="720" height="954" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Post for the<br><em>tenth floor.</em></h2>
+        <p>What should Chip and Splash build tomorrow? Write to the creator of this page. The beavers have four sticks and half a pine cone left.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Chip and Splash…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../beaver.svg" alt="" width="44" height="40">Balcony<span>Beaver</span></a>
+  <a href="#start">Back to top ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">Other balconies</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/en/" hreflang="en">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/en/" hreflang="en">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/en/" hreflang="en">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/en/" hreflang="en">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/en/" hreflang="en">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/en/" hreflang="en">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/en/" hreflang="en">BalconyDog <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-alpaca/en/" hreflang="en">BalconyAlpaca <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+
+
